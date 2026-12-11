@@ -19,7 +19,7 @@ el componente de las 6 páginas de módulo, y documentar qué se aplicó y qué 
 - [x] 2. Cabecera: logo en su propia línea, encima del back link no; `alt=""` — prueba: captura de /core a 1440 y 390.
 - [x] 3. Legibilidad: `text-wrap` en títulos y párrafos, párrafos ≤ ~75ch — prueba: detect sin `line-length` en /ion.
 - [x] Build: `npm run build` pasa.
-- [ ] `rsc risk` y reviewer si tier ≥ 1.
+- [x] `rsc risk` y reviewer si tier ≥ 1.
 - [x] `HARNESS-LOG.md` escrito.
 
 ## Evidence
@@ -27,8 +27,8 @@ el componente de las 6 páginas de módulo, y documentar qué se aplicó y qué 
 - 2: capturas 1440/390 de /core: volver → logo → H1 en orden.
 - 3: detect sin line-length/straggler/unbalanced-heading en ProductPage (72ch daba ~90 car.; 60ch limpio).
 - Build: `npm run build` exit 0.
-- rsc risk: tier 1, 1 reviewer — pendiente de resultado.
+- rsc risk: tier 1 → 1 reviewer: APPROVE, 0 blockers. Aplicados: DESIGN.md:143 ya no lista el enlace volver como muted; focus de píldoras en --rel-color; regla duplicada eliminada. Build exit 0 tras los cambios.
 - Tests / security scan: no executed (el proyecto no tiene).
 
 ## Next
-Aplicar lo que diga el reviewer; luego commit y PR 1 (código → main) y PR 2 (log → rsc/knowledge).
+Commit en harness-demo-gutberblanco, push a origin, PR 1 (código → altacrest main) y PR 2 (log → rsc/knowledge). Pendiente de confirmación del usuario.
